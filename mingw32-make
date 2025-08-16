@@ -1,0 +1,207 @@
+[
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/main.d\" -Wa,-a,-ad,-alms=build/main.lst Core/C/Src/main.c -o build/main.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\main.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/gpio.d\" -Wa,-a,-ad,-alms=build/gpio.lst Core/C/Src/gpio.c -o build/gpio.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\gpio.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/i2c.d\" -Wa,-a,-ad,-alms=build/i2c.lst Core/C/Src/i2c.c -o build/i2c.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\i2c.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/tim.d\" -Wa,-a,-ad,-alms=build/tim.lst Core/C/Src/tim.c -o build/tim.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\tim.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_it.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_it.lst Core/C/Src/stm32f1xx_it.c -o build/stm32f1xx_it.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\stm32f1xx_it.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_msp.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_msp.lst Core/C/Src/stm32f1xx_hal_msp.c -o build/stm32f1xx_hal_msp.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\stm32f1xx_hal_msp.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_gpio_ex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_gpio_ex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c -o build/stm32f1xx_hal_gpio_ex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_i2c.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_i2c.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c -o build/stm32f1xx_hal_i2c.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_i2c.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c -o build/stm32f1xx_hal.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_rcc.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_rcc.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c -o build/stm32f1xx_hal_rcc.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_rcc_ex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_rcc_ex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c -o build/stm32f1xx_hal_rcc_ex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_gpio.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_gpio.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c -o build/stm32f1xx_hal_gpio.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_dma.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_dma.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c -o build/stm32f1xx_hal_dma.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_cortex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_cortex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c -o build/stm32f1xx_hal_cortex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_pwr.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_pwr.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c -o build/stm32f1xx_hal_pwr.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_flash.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_flash.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c -o build/stm32f1xx_hal_flash.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_flash_ex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_flash_ex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c -o build/stm32f1xx_hal_flash_ex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_exti.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_exti.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c -o build/stm32f1xx_hal_exti.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_tim.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_tim.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c -o build/stm32f1xx_hal_tim.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_tim_ex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_tim_ex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c -o build/stm32f1xx_hal_tim_ex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/system_stm32f1xx.d\" -Wa,-a,-ad,-alms=build/system_stm32f1xx.lst Core/C/Src/system_stm32f1xx.c -o build/system_stm32f1xx.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\system_stm32f1xx.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/dma.d\" -Wa,-a,-ad,-alms=build/dma.lst Core/C/Src/dma.c -o build/dma.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\dma.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/usart.d\" -Wa,-a,-ad,-alms=build/usart.lst Core/C/Src/usart.c -o build/usart.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\usart.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_uart.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_uart.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c -o build/stm32f1xx_hal_uart.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_uart.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/spi.d\" -Wa,-a,-ad,-alms=build/spi.lst Core/C/Src/spi.c -o build/spi.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\spi.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_spi.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_spi.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c -o build/stm32f1xx_hal_spi.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_spi.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/adc.d\" -Wa,-a,-ad,-alms=build/adc.lst Core/C/Src/adc.c -o build/adc.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\C\\Src\\adc.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_adc.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_adc.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c -o build/stm32f1xx_hal_adc.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_adc.c"
+    },
+    {
+        "command": "arm-none-eabi-gcc -c -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/stm32f1xx_hal_adc_ex.d\" -Wa,-a,-ad,-alms=build/stm32f1xx_hal_adc_ex.lst Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c -o build/stm32f1xx_hal_adc_ex.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_adc_ex.c"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/CXXmain.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/CXXmain.lst Core/CXX/Src/CXXmain.cpp -o build/CXXmain.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Core\\CXX\\Src\\CXXmain.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/AS5600.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/AS5600.lst AS5600_Library/Src/AS5600.cpp -o build/AS5600.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\AS5600_Library\\Src\\AS5600.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/BLDCMotor.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/BLDCMotor.lst BLDCMotor_Library/Src/BLDCMotor.cpp -o build/BLDCMotor.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\BLDCMotor_Library\\Src\\BLDCMotor.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/basicMath.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/basicMath.lst Math_Library/Basic_Math_Library/Src/basicMath.cpp -o build/basicMath.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Math_Library\\Basic_Math_Library\\Src\\basicMath.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/lowPassFilter.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/lowPassFilter.lst Math_Library/LowPassFilter/Src/lowPassFilter.cpp -o build/lowPassFilter.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Math_Library\\LowPassFilter\\Src\\lowPassFilter.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/PID.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/PID.lst Math_Library/PID/Src/PID.cpp -o build/PID.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\Math_Library\\PID\\Src\\PID.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/SerialPlot.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/SerialPlot.lst SerialPlot_Library/Src/SerialPlot.cpp -o build/SerialPlot.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\SerialPlot_Library\\Src\\SerialPlot.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/PS2.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/PS2.lst PS2_Library/Src/PS2.cpp -o build/PS2.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\PS2_Library\\Src\\PS2.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/ADC.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/ADC.lst ADC_Library/Src/ADC.cpp -o build/ADC.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\ADC_Library\\Src\\ADC.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/JY60.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/JY60.lst JY60_Library/Src/JY60.cpp -o build/JY60.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\JY60_Library\\Src\\JY60.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/MPU6050.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/MPU6050.lst MPU6050_Library/Src/MPU6050.cpp -o build/MPU6050.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\MPU6050_Library\\Src\\MPU6050.cpp"
+    },
+    {
+        "command": "arm-none-eabi-g++ -c -lstdc++ -mcpu=cortex-m3 -mthumb   -DUSE_HAL_DRIVER -DSTM32F103xB -ICore/C/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32F1xx/Include -IDrivers/CMSIS/Include -ICore/Inc -Og -Wall -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF\"build/MPU6050Function.d\"  -ICore/CXX/Inc -IAS5600_Library/Inc -IBLDCMotor_Library/Inc -IMath_Library/Basic_Math_Library/Inc -IMath_Library/LowPassFilter/Inc -IMath_Library/PID/Inc -ISerialPlot_Library/Inc -IPS2_Library/Inc -IMPU6050_Library/Inc -IADC_Library/Inc -IJY60_Library/Inc -IMPU6050_Library/Inc  -g -ggdb3 -fno-rtti -fno-exceptions -fverbose-asm -fdata-sections -ffunction-sections -fpermissive -Wa,-ahlms=build/MPU6050Function.lst MPU6050_Library/Src/MPU6050Function.cpp -o build/MPU6050Function.o",
+        "directory": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60",
+        "file": "c:\\Users\\zyb\\Desktop\\embedded_projects\\basic_projects\\STM32F103C8T6_balanceCar_JY60\\MPU6050_Library\\Src\\MPU6050Function.cpp"
+    }
+]
